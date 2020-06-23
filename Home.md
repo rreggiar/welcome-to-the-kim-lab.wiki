@@ -1,7 +1,9 @@
-Welcome to the welcome-to-the-kim-lab wiki!
+Welcome to the Kim Lab bioinformatics wiki!
+
+Maintainers:
+* Roman Reggiardo (rreggiar)
+* Andy Davidson (aedavids)
+
+See the sidebar for relevant information and resources
 
 
-
-data dictionary
-
-test git push permission
