@@ -48,8 +48,6 @@ ENST00000450305.2|ENSG00000223972.5|OTTHUMG00000000961.2|OTTHUMT00000002844.2|DD
     * length of reference transcript. do not confuse this with transcript length col.
 - col 7: reference bio type
     
-name col 7: where did this data come from?
-
 ```
 # n = 1 return first split
 # n = -1 return all splits
