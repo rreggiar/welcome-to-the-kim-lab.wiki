@@ -1,7 +1,5 @@
 # Kras IPSC data overview
 
-Follow up from separate meeting with Prof and Roman on 6/9/2020, and addition notes
-
 Goal: find evidence that extracellular RNA influences IPSC differetiation
 
 ## data set :
@@ -53,6 +51,7 @@ NB551675:38:HTMGLAFXY:1:11101:10183:1121    163 chr21   8254748 0   113M    =   
      ```
         
      + second line
+
      ```
         $ cat ~/t | head -n 2 | tail -1
         NB551675:38:HTMGLAFXY:1:11101:10183:1121    83  chr21   8254748 0   113M    =   8254748 -113    GCCATGATTAAGAGGGACGGCCGGGGGCATTCGTATTGCGCCGCTAGAGGTGAAATTCTTGGACCGGCGCAAGACGGACCAGAGCGAAAGCATTTGCCAAGAATGTTTTCATT   <///A//EAE///<A/EEEEEAE<<EEEEAEEEEEEEEEEEEAEEEEEEA/EE/EEEEEEEEEEAEEEEAEEEAEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEAAAAA   NH:i:8  HI:i:1  AS:i:224    nM:i:0
