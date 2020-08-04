@@ -9,3 +9,34 @@ $ find . -type d -name "*scrip*" -print | grep -v anaconda3
 ./SalmonTools/scripts
 ./exoTIC-biomarkers/scripts
 ```
+
+# 1) estimating abundance
+1. create a salmon index from the reference transcripts
+> the annotations (ie the reference transcripts) can be found at
+```
+(base) [aedavids@courtyard genomes.annotations]$ ls
+adapters/                                            gencode.32/             repeat.browser.hg38reps.fa
+alu.j.bed                                            gencode.34/             rmsk.tx.2.gene
+alu.s.bed                                            gencode.te.cons.gtf     rmsk.tx.genes
+alu.total.bed                                        GRCh38_rmsk_TE.gtf      rmsk.tx.names
+alu.y.bed                                            HG.38/                  te.element.consensus.fa
+atac./                                               hg38.chrom.sizes        tmp.rmsk.fa
+atac.hg38/                                           HG.38.w.te.cons/        UCSC.gb.rep.fa
+atac.te.consensus/                                   hg_rep.fa               ucsc.rmsk.gene.names.txt
+atac.te.locus/                                       ltr7.gtf                ucsc.rmsk.tx.2.gene.csv
+GCA_000001405.15_GRCh38_no_alt_analysis_set.dict     ltr7.mafft.fasta        ucsc.rmsk.tx.names.txt
+GCA_000001405.15_GRCh38_no_alt_analysis_set.fna      ltr7.seq.fasta          ucsc.rmsk.tx.name.txt
+GCA_000001405.15_GRCh38_no_alt_analysis_set.fna.fai  preparsed/
+gencode.31/                                          quant.data.summary.csv
+```
+
+> The generated index files can be found at
+```
+base) [aedavids@courtyard indexes]$ ls
+decoy/                            gen.34.ucsc.locus.index/         repguide.bowtie.indexes/
+gen.31.rmsk.q.6.k.31.index/       gencode.32.v.1.index/            sel.aln.gen.34.index.salmon.1.2.1/
+gen.31.ucsc.rmsk.k.31.q.6.index/  gencode.te.locus.v.1.index/      sel.aln.gen.34.ucsc.rmsk.index.salmon.1.2.1/
+gen.32.te.cons.index/             gen.v31.k.31.v.0.14.index/       te.consensus.v.1.index/
+gen.32.ucsc.rmsk.index/           new.gen.31.rmsk.q.6.k.31.index/  te.locus.v.1.index/
+```
+2. use 'salmon quant' to calculate the estimated abundance of our samples 
