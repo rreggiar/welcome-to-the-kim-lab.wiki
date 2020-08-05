@@ -14,6 +14,9 @@ $ find . -type d -name "*scrip*" -print | grep -v anaconda3
 1. create a salmon index from the reference transcripts
 > the annotations (ie the reference transcripts) can be found at
 ```
+(base) [aedavids@courtyard genomes.annotations]$ pwd
+/public/groups/kimlab/genomes.annotations
+
 (base) [aedavids@courtyard genomes.annotations]$ ls
 adapters/                                            gencode.32/             repeat.browser.hg38reps.fa
 alu.j.bed                                            gencode.34/             rmsk.tx.2.gene
@@ -32,6 +35,9 @@ gencode.31/                                          quant.data.summary.csv
 
 > The generated index files can be found at
 ```
+(base) [aedavids@courtyard indexes]$ pwd
+/public/groups/kimlab/indexes
+
 base) [aedavids@courtyard indexes]$ ls
 decoy/                            gen.34.ucsc.locus.index/         repguide.bowtie.indexes/
 gen.31.rmsk.q.6.k.31.index/       gencode.32.v.1.index/            sel.aln.gen.34.index.salmon.1.2.1/
