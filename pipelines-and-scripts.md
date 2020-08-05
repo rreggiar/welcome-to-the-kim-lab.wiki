@@ -73,7 +73,26 @@ gen.32.ucsc.rmsk.index/           new.gen.31.rmsk.q.6.k.31.index/  te.locus.v.1.
 ## 2. create a SummarizedExperiment data object
 ref: [https://bioconductor.org/packages/release/bioc/vignettes/SummarizedExperiment/inst/doc/SummarizedExperiment.html](https://bioconductor.org/packages/release/bioc/vignettes/SummarizedExperiment/inst/doc/SummarizedExperiment.html)
 
-The SummarizedExperiment are used in many downstream processing. E.G. DESeq2
+SummarizedExperiment objects are used in many downstream processing. E.G. DESeq2
 
 1. creating a tx2Gene file
-this file has two columns and maps the transcript ids in the salmon quant.sf file to gene ids.
+this file has two columns and maps the transcript ids in the salmon quant.sf file to gene ids. Given a quant.sf you can figure out which index file was used during the 'salmon quant' processing by looking in the cmd_info.json file
+
+```
+(base) [aedavids@courtyard gencode.salmon.out]$ pwd
+/public/groups/kimlab/kras.ipsc/bulk.data/day.5/ctrl.1/gencode.salmon.out
+(base) [aedavids@courtyard gencode.salmon.out]$ cat cmd_info.json |jq
+{
+  "salmon_version": "1.0.0",
+  "index": "/public/groups/kimlab/indexes/gencode.32.v.1.index/",
+  "libType": "A",
+  "mates1": "output_forward_paired.fq.gz",
+  "mates2": "output_reverse_paired.fq.gz",
+  "threads": "16",
+  "validateMappings": [],
+  "gcBias": [],
+  "seqBias": [],
+  "output": "/public/groups/kimlab/kras.ipsc/bulk.data/day.5/ctrl.1/gencode.salmon.out/",
+  "auxDir": "aux_info"
+}
+``` 
