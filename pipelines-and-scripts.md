@@ -10,7 +10,7 @@ $ find . -type d -name "*scrip*" -print | grep -v anaconda3
 ./exoTIC-biomarkers/scripts
 ```
 
-# 1) estimating abundance
+## 1) estimating abundance
 1. create a salmon index from the reference transcripts
 > the annotations (ie the reference transcripts) can be found at
 ```
@@ -69,3 +69,11 @@ gen.32.ucsc.rmsk.index/           new.gen.31.rmsk.q.6.k.31.index/  te.locus.v.1.
 ```
 
 2. use 'salmon quant' to calculate the estimated abundance of our samples 
+
+## 2. create a SummarizedExperiment data object
+ref: [https://bioconductor.org/packages/release/bioc/vignettes/SummarizedExperiment/inst/doc/SummarizedExperiment.html](https://bioconductor.org/packages/release/bioc/vignettes/SummarizedExperiment/inst/doc/SummarizedExperiment.html)
+
+The SummarizedExperiment are used in many downstream processing. E.G. DESeq2
+
+1. creating a tx2Gene file
+this file has two columns and maps the transcript ids in the salmon quant.sf file to gene ids.
