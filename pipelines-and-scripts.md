@@ -39,4 +39,33 @@ gen.31.ucsc.rmsk.k.31.q.6.index/  gencode.te.locus.v.1.index/      sel.aln.gen.3
 gen.32.te.cons.index/             gen.v31.k.31.v.0.14.index/       te.consensus.v.1.index/
 gen.32.ucsc.rmsk.index/           new.gen.31.rmsk.q.6.k.31.index/  te.locus.v.1.index/
 ```
+> the info.json contains the name of the generated index in a given directory. Our naming convention is it should match the directory name
+```
+(base) [aedavids@courtyard gencode.32.v.1.index]$ pwd
+/public/groups/kimlab/indexes/gencode.32.v.1.index
+(base) [aedavids@courtyard gencode.32.v.1.index]$ cat info.json |jq
+{
+  "index_version": 4,
+  "reference_gfa": [
+    "gencode.32.v.1.index"
+  ],
+  "sampling_type": "dense",
+  "k": 31,
+  "num_kmers": 140115237,
+  "num_contigs": 1423672,
+  "seq_length": 182825397,
+  "have_ref_seq": true,
+  "have_edge_vec": false,
+  "SeqHash": "4260e6940afd09855e30858f10b1382e01f2dc08d0c8148e279649e8f97cf722",
+  "NameHash": "b3eb3ec3cd90dd39a891ce776b0967e12eb805015fe1ec6b349371928afaff5f",
+  "SeqHash512": "2bc9ae123f8d65c9f4b90fed5c1ebd2346920a7c48719b2b60b97274c348ecdf9b53758a497c290504a0327f231d29b4be33e838df788b3a0fbf1a73c25b5f4f",
+  "NameHash512": "e7d55425e73a21f751e6a083075edb98aac2bb9985e067ae37c2afa585a3a7e7b9cc72e088fcd07bee9cd90389dc5800465a3382a80cdf2f4179b681e862919f",
+  "DecoySeqHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "DecoyNameHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "num_decoys": 0,
+  "first_decoy_index": 18446744073709552000
+}
+(base) [aedavids@courtyard gencode.32.v.1.index]$ 
+```
+
 2. use 'salmon quant' to calculate the estimated abundance of our samples 
