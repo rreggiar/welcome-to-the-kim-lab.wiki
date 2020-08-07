@@ -102,3 +102,21 @@ this file has two columns and maps the transcript ids in the salmon quant.sf fil
   "auxDir": "aux_info"
 }
 ``` 
+salmon idex output
+```
+/public/groups/kimlab/indexes/gen.v31.k.31.v.0.14.index
+(base) [aedavids@courtyard gen.v31.k.31.v.0.14.index]$ cat refInfo.json |jq
+{
+  "ReferenceFiles": [
+    "gencode.v31.transcripts.fa"
+  ]
+}
+```
+
+create tx2gen file from the reference annotation
+```
+/public/groups/kimlab/genomes.annotations/gencode.31
+```
+has a bunch of csv files. not clear what the source of all these transcript and gene id maps was or how they where constructed
+
+Roman said "use cut -d '|' " to create the tx2Gene file. "you do not need to touch the quant.sf files" the names are compound however also long at the tx2gene values are in the quant.sf files you will be okay
