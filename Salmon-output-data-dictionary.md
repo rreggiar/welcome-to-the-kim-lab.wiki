@@ -30,6 +30,7 @@ ENST00000450305.2|ENSG00000223972.5|OTTHUMG00000000961.2|OTTHUMT00000002844.2|DD
 ```
 
 - There are multiple name delimintated by '|'.
+- <span style="color:red">be careful, index in python start at zero. In R it starts at 1</span>
 - col 0: ENST00000450305.5
     * Ensembl transcript stable id with version information. 
     * the version information is '.5'
@@ -41,7 +42,7 @@ ENST00000450305.2|ENSG00000223972.5|OTTHUMG00000000961.2|OTTHUMT00000002844.2|DD
 - col 3: OTTHUMT00000362751.1
     * ???? transcript name with version information ???
 - col 4: DDX11L1-202
-    * DDX11L1 is HGNC Symbol '202' is a specific transcript for the gene. Some time the term iso form is used instead of transcript
+    * DDX11L1 is HGNC Symbol '202' is a specific transcript for the gene. Sometimes the term iso form is used instead of transcript
 - col 5: DDX11L1
     * HGNC Symbol
 - col 6: 1657
